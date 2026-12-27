@@ -1,117 +1,76 @@
 # NQWD · mennuq
 
-**Founder & Developer** · `C# / .NET` · `Python` · `C++` · `sing-box` · `Win32 API`
+**Founder & Developer** · `C# / .NET` · `C++` · `Python` · `sing-box` · `Win32 API`
 
-**[Download NQWD (Windows x64)](https://nqwd.org/releases/NQWD-Setup.exe)** · **[Website (nqwd.org)](https://nqwd.org)** · **[Discord](https://discord.gg/jKYXzSPk4v)** · **[Dynasty Hub](https://www.dynasty-hub.online/)**
+[![Download NQWD](https://img.shields.io/badge/Download_NQWD-Win_10%2F11_x64-22c55e?style=for-the-badge&labelColor=111318)](https://nqwd.org/releases/NQWD-Setup.exe)
+[![Website](https://img.shields.io/badge/Website-nqwd.org-1f2430?style=for-the-badge&labelColor=111318)](https://nqwd.org)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=111318)](https://discord.gg/jKYXzSPk4v)
+[![Dynasty Hub](https://img.shields.io/badge/Dynasty_Hub-Online-1f2430?style=for-the-badge&labelColor=111318)](https://www.dynasty-hub.online/)
 
 ---
 
 <details open>
 <summary><b>🇷🇺 Русский</b></summary>
 
-### Зачем нужен NQWD
-**NQWD** — это утилита для Windows 10/11, в которой собраны умная маршрутизация трафика, защита соединения и настройка внешнего вида системы. Она позволяет свободно пользоваться нужными сервисами без лишнего пинга в онлайн-играх и менять оформление Windows без установки тяжёлого софта.
+<br>
 
-### Что делает программа
-* **Shield & Smart Routing:** пускает трафик до нужных сервисов через защищённый туннель, а онлайн-игры (CS2, Dota 2, Valorant и др.), банки и локальные ресурсы оставляет напрямую.
-* **Узлы в разных странах:** подключение к серверам в Германии (Frankfurt) и Нидерландах (Amsterdam) вручную или по лучшему пингу, плюс работа `24/7` после закрытия окна или перезагрузки ПК.
-* **Безопасность и стабильность:** привязка лицензии к железу (HWID + Windows DPAPI), Kill Switch, защита от утечек и подмены DNS, а также быстрый возврат сетевых настроек.
-* **Appearance Studio:** каталог 4K-обоев и загрузка своих фонов без захламления диска, живые обои, прозрачность панели задач и быстрые твики Windows 11.
+**NQWD** — утилита для Windows 10/11, которая решает две задачи в одном окне: открывает нужные сервисы без роста пинга в играх и позволяет нормально настроить внешний вид системы без десятка тяжёлых программ.
 
-### Плюсы
-* **Низкий пинг в играх:** игровой трафик не идёт через лишние маршруты, задержка остаётся минимальной.
-* **Не забивает диск и систему:** активные обои сжимаются в лёгкий файл, а фоновый режим работает без лишней нагрузки.
-* **Чистое удаление:** при удалении из самой программы или через «Приложения» Windows убираются автозапуск, ключи реестра, сетевые правки и файлы.
+### Что умеет
+- **Shield и умная маршрутизация:** пускает Discord, YouTube, ChatGPT и другие сервисы через локальный DPI-обход или защищённый туннель. CS2, Dota 2, Valorant, банки и локальные сайты идут напрямую.
+- **Серверы в Европе (`24/7`):** Германия (Frankfurt) и Нидерланды (Amsterdam) — выбор вручную или автоподбор по минимальному пингу. Работает в фоне после закрытия окна, сам переподключается при обрыве и поднимается после перезагрузки.
+- **Защита и быстрый откат:** привязка лицензии к железу (`HWID` + `DPAPI`), Kill Switch, защита от утечек и подмены DNS, плюс сброс сетевых настроек в сток в один клик.
+- **Appearance Studio:** каталог 4K и живых обоев, загрузка своих фонов, прозрачность панели задач и быстрые твики Windows 11.
 
-### Языки программы
-`Русский` · `English` · `Türkçe` · `Українська` · `Polski`
+### Без лишнего
+- **Пинг в играх не растёт** — игровой трафик вообще не заходит в туннель.
+- **Не жрёт диск и процессор** — активные обои сжимаются в один лёгкий файл, а фон работает тихо.
+- **Чистое удаление** — сносится через саму программу или «Приложения» Windows, подчищая автозапуск, реестр, DNS и все файлы.
+
+**Языки интерфейса:** `Русский` · `English` · `Türkçe`
 
 </details>
 
 <details>
 <summary><b>🇬🇧 English</b></summary>
 
-### Why Use NQWD
-**NQWD** is a Windows 10/11 utility that brings smart traffic routing, connection protection, and system appearance customization into one lightweight app. It keeps required services working without hurting ping in online games and lets you customize Windows without heavy third-party tools.
+<br>
 
-### What It Does
-* **Shield & Smart Routing:** sends traffic for target services through a protected tunnel while keeping online games (CS2, Dota 2, Valorant, etc.), banks, and local sites on a direct connection.
-* **Multi-Region Nodes:** connects to servers in Germany (Frankfurt) and the Netherlands (Amsterdam) manually or by lowest ping, with `24/7` background and boot-time operation.
-* **Security & Reliability:** hardware-locked licensing (HWID + Windows DPAPI), Kill Switch, DNS leak/hijack protection, and automatic network recovery.
-* **Appearance Studio:** online 4K wallpaper gallery and custom backgrounds without bloating disk space, live wallpapers, taskbar transparency, and quick Windows 11 tweaks.
+**NQWD** is a lightweight Windows 10/11 utility that combines smart traffic routing, DPI bypass, and clean desktop customization. It keeps blocked services working without touching your ping in online games.
 
-### Key Benefits
-* **Low In-Game Ping:** game traffic skips unnecessary hops so latency stays low.
-* **Light on Disk & System:** active wallpapers are compressed into a small file instead of piling up gigabytes, and background mode stays clean.
-* **Clean Removal:** uninstalling from the app or Windows Apps removes startup entries, registry keys, network changes, and program files.
+### Features
+- **Shield & Smart Routing:** routes Discord, YouTube, ChatGPT, and selected services through local DPI bypass or an encrypted tunnel while keeping CS2, Dota 2, Valorant, banking, and local traffic direct.
+- **EU Nodes (`24/7`):** Germany (Frankfurt) and the Netherlands (Amsterdam) with manual selection or automatic lowest-ping routing. Stays active in the background, auto-reconnects on drops, and survives reboots.
+- **Security & Recovery:** hardware-bound licensing (`HWID` + `DPAPI`), Kill Switch, DNS leak protection, and one-click network reset.
+- **Appearance Studio:** 4K & live wallpaper gallery, custom backgrounds, taskbar transparency, and quick Windows 11 tweaks.
 
-### App Languages
-`Русский` · `English` · `Türkçe` · `Українська` · `Polski`
+### Built to stay out of the way
+- **Zero ping penalty** — game traffic skips the tunnel completely.
+- **Light on disk & CPU** — active wallpapers are compressed into a single small file instead of piling up gigabytes.
+- **Clean uninstall** — removing the app clears startup entries, registry keys, network edits, and leftover files.
+
+**Languages:** `Русский` · `English` · `Türkçe`
 
 </details>
 
 <details>
 <summary><b>🇹🇷 Türkçe</b></summary>
 
-### NQWD Neden Kullanılır?
-**NQWD**, akıllı trafik yönlendirme, bağlantı koruması ve Windows 10/11 görünüm özelleştirmesini tek bir hafif uygulamada birleştiren araçtır. İhtiyaç duyulan servislere erişim sağlarken çevrimiçi oyunlarda pingi yükseltmez ve ağır ek programlara gerek kalmadan sistemi kişiselleştirir.
+<br>
 
-### Neler Yapar?
-* **Shield & Akıllı Yönlendirme:** hedef servis trafiğini korumalı tünelden geçirirken çevrimiçi oyunları (CS2, Dota 2, Valorant vb.), bankaları ve yerel siteleri doğrudan bağlantıda tutar.
-* **Farklı Bölgelerde Sunucular:** Almanya (Frankfurt) ve Hollanda (Amsterdam) sunucularına manuel veya en düşük pinge göre bağlanır; pencere kapansa ya da PC yeniden başlasa bile `7/24` çalışabilir.
-* **Güvenlik ve Kararlılık:** donanıma bağlı lisanslama (HWID + Windows DPAPI), Kill Switch, DNS koruması ve otomatik ağ kurtarma sunar.
-* **Appearance Studio:** diski şişirmeden 4K duvar kağıdı galerisi ve özel arka planlar, canlı duvar kağıtları, şeffaf görev çubuğu ve hızlı Windows 11 ayarları sağlar.
+**NQWD**, oyun pingini bozmadan engelli servislere erişmeni sağlayan ve sistemi yormadan Windows 10/11 görünümünü özelleştiren hafif bir masaüstü aracı.
 
-### Avantajları
-* **Oyunlarda Düşük Ping:** oyun trafiği gereksiz yollara girmez, gecikme düşük kalır.
-* **Disk ve Sistem Dostu:** aktif duvar kağıdı sıkıştırılarak tek hafif dosyada tutulur, arka plan modu sistemi yormaz.
-* **Temiz Kaldırma:** uygulama içinden veya Windows Uygulamalar üzerinden kaldırıldığında başlangıç girdileri, kayıt defteri anahtarları, ağ ayarları ve dosyalar temizlenir.
+### Özellikler
+- **Shield ve Akıllı Yönlendirme:** Discord, YouTube, ChatGPT ve seçili servisleri yerel DPI aşımı veya şifreli tünel üzerinden açar. CS2, Dota 2, Valorant, bankalar ve yerel siteler doğrudan bağlantıda kalır.
+- **Avrupa Sunucuları (`7/24`):** Almanya (Frankfurt) ve Hollanda (Amsterdam) düğümlerine manuel ya da en düşük pinge göre otomatik bağlanır. Pencereyi kapatsan veya PC yeniden başlasa bile arka planda kopmadan çalışır.
+- **Güvenlik ve Kurtarma:** Donanıma bağlı lisans (`HWID` + `DPAPI`), Kill Switch, DNS sızıntı koruması ve tek tıkla ağ ayarlarını sıfırlama.
+- **Appearance Studio:** Diski doldurmayan 4K ve canlı duvar kağıtları, özel arka plan desteği, şeffaf görev çubuğu ve pratik Windows 11 ayarları.
 
-### Uygulama Dilleri
-`Русский` · `English` · `Türkçe` · `Українська` · `Polski`
+### Kısaca artıları
+- **Oyunlarda +0 ms fark** — oyun trafiği tünele girmez, pingin değişmez.
+- **Disk ve CPU dostu** — aktif duvar kağıdı tek bir hafif dosyaya sıkıştırılır, arka planda sistemi yormaz.
+- **İz bırakmadan kalkar** — uygulama içinden veya Windows ayarlarından sildiğinde başlangıç girdileri, kayıt defteri, DNS ayarları ve tüm dosyalar tamamen temizlenir.
 
-</details>
-
-<details>
-<summary><b>🇺🇦 Українська</b></summary>
-
-### Навіщо потрібен NQWD
-**NQWD** — це утиліта для Windows 10/11, у якій поєднані розумна маршрутизація трафіку, захист з'єднання та налаштування зовнішнього вигляду системи. Вона допомагає спокійно користуватися потрібними сервісами без зайвого пінгу в онлайн-іграх і змінювати оформлення Windows без важких сторонніх програм.
-
-### Що робить програма
-* **Shield & Smart Routing:** спрямовує трафік до потрібних сервісів через захищений тунель, а онлайн-ігри (CS2, Dota 2, Valorant тощо), банки та локальні ресурси залишає напряму.
-* **Вузли в різних країнах:** підключення до серверів у Німеччині (Frankfurt) та Нідерландах (Amsterdam) вручну або за найкращим пінгом, плюс робота `24/7` після закриття вікна чи перезавантаження ПК.
-* **Безпека та стабільність:** прив'язка ліцензії до заліза (HWID + Windows DPAPI), Kill Switch, захист від витоків та підміни DNS, а також швидке відновлення мережевих налаштувань.
-* **Appearance Studio:** каталог 4K-шпалер і завантаження власних фонів без засмічення диска, живі шпалери, прозорість панелі завдань і швидкі твіки Windows 11.
-
-### Плюси
-* **Низький пінг в іграх:** ігровий трафік не йде через зайві маршрути, затримка залишається мінімальною.
-* **Не забиває диск і систему:** активні шпалери стискаються в легкий файл, а фоновий режим працює без зайвого навантаження.
-* **Чисте видалення:** при видаленні з самої програми або через «Програми» Windows прибираються автозапуск, ключі реєстру, мережеві зміни та файли.
-
-### Мови програми
-`Русский` · `English` · `Türkçe` · `Українська` · `Polski`
-
-</details>
-
-<details>
-<summary><b>🇵🇱 Polski</b></summary>
-
-### Po co używać NQWD
-**NQWD** to narzędzie dla Windows 10/11 łączące inteligentny routing ruchu, ochronę połączenia oraz personalizację wyglądu systemu w jednej lekkiej aplikacji. Pozwala wygodnie korzystać z potrzebnych usług bez podbijania pingu w grach online i dopasować Windows bez ciężkich programów zewnętrznych.
-
-### Co robi program
-* **Shield & Smart Routing:** kieruje ruch do wybranych usług przez chroniony tunel, a gry online (CS2, Dota 2, Valorant itd.), banki i zasoby lokalne zostawia na połączeniu bezpośrednim.
-* **Węzły w różnych lokalizacjach:** połączenia z serwerami w Niemczech (Frankfurt) oraz Holandii (Amsterdam) ręcznie lub po najniższym pingu, z pracą `24/7` po zamknięciu okna lub restarcie PC.
-* **Bezpieczeństwo i stabilność:** powiązanie licencji ze sprzętem (HWID + Windows DPAPI), Kill Switch, ochrona DNS oraz szybkie przywracanie ustawień sieciowych.
-* **Appearance Studio:** katalog tapet 4K i własne tła bez zaśmiecania dysku, tapety na żywo, przezroczystość paska zadań oraz szybkie zmiany w Windows 11.
-
-### Zalety
-* **Niski ping w grach:** ruch z gier nie idzie zbędnymi trasami, więc opóźnienia pozostają niskie.
-* **Lekki dla dysku i systemu:** aktywna tapeta jest kompresowana do małego pliku zamiast zajmować gigabajty, a tryb w tle działa sprawnie.
-* **Czyste usuwanie:** deinstalacja z aplikacji lub ustawień Windows usuwa autostart, wpisy w rejestrze, zmiany sieciowe i pliki.
-
-### Języki programu
-`Русский` · `English` · `Türkçe` · `Українська` · `Polski`
+**Arayüz dilleri:** `Русский` · `English` · `Türkçe`
 
 </details>
